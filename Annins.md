@@ -1,0 +1,1 @@
+Criaturas outrora espectros que se juntaram a o líder Annin, em busca da criação e beleza.
