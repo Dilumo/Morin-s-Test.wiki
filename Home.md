@@ -15,3 +15,4 @@ Veja os tópicos abordados nesse jogo:
 [3]:https://github.com/Dilumo/Morin-s-Test/wiki/Ranais
 [4]:https://github.com/Dilumo/Morin-s-Test/wiki/Annins
 [5]:https://github.com/Dilumo/Morin-s-Test/wiki/Morin
+[6]:https://github.com/Dilumo/Morin-s-Test/wiki/A-grande-jornada
