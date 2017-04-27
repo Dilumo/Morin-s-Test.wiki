@@ -1,0 +1,1 @@
+Criaturas outrora espectros que se juntaram o seu líder Ranai, em busca da destruição de toda criação.
