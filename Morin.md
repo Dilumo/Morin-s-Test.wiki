@@ -1,0 +1,2 @@
+# Morin
+Primeiro elementarista, criador dos 7 testes de comunhão elemental, que também participou da grande jornada dimensional. Onde pode estar entre as dimensões e sentir os elementos em sua forma pura.
