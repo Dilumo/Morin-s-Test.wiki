@@ -1,0 +1,1 @@
+Uma ação tomada pela organização Gaain, pare restituir a harmonia, que corrompida confundia os Ranais e Annis, crinado a distorção da realidade e instabilizando o núcleo de Tairuz.
