@@ -12,4 +12,5 @@ Veja os tópicos abordados nesse jogo:
 
 [1]:https://github.com/Dilumo/Morin-s-Test/wiki/Universo
 [2]:https://github.com/Dilumo/Morin-s-Test/wiki/Tairuz
+[3]:https://github.com/Dilumo/Morin-s-Test/wiki/Ranais
 [4]:https://github.com/Dilumo/Morin-s-Test/wiki/Annins
