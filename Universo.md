@@ -1,4 +1,3 @@
-# Universo
 Relata uma realidade de uma corda distante da nossa, que tem como principio o misticismo como algo natural.
 
 ## Principio
